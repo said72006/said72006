@@ -71,6 +71,21 @@ Java command-line contact manager with CRUD operations, search, validation, and 
 
 ---
 
+## ✅ Automated project checks
+
+Live GitHub Actions results for selected projects:
+
+- [Python chat — tests](https://github.com/said72006/python-multi-user-chat/actions/workflows/python-tests.yml)
+- [Java address book — tests](https://github.com/said72006/Address_Book_System/actions/workflows/java-tests.yml)
+- [Airport management — build & model tests](https://github.com/said72006/GIAMS-Airport-Management-System/actions/workflows/java-ci.yml)
+- [Java training website — static checks](https://github.com/said72006/Final-exam-introduction-to-computing/actions/workflows/site-check.yml)
+- [Enterprise network — documentation checks](https://github.com/said72006/TechStart-Enterprise-Network/actions/workflows/docs-check.yml)
+- [Bandit writeups — document checks](https://github.com/said72006/OverTheWire-Bandit-Writeups/actions/workflows/writeups-check.yml)
+
+Checks cover documented aspects of each repository; a green build does not replace a full security audit or manual testing.
+
+---
+
 ## 🎯 Current Learning Journey
 
 ```text

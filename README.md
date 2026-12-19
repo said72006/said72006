@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Said Ahmed Abu-Fouda
 
-### Computer Science Student • Networking & Cybersecurity Learner • Java & Python Developer
+### Computer Science Student • Laravel Web Development • Networking & Cybersecurity
 
-Building practical projects, strengthening my Linux and networking skills, and documenting my cybersecurity learning journey.
+I build practical projects with PHP, Laravel, Java, and Python. I’m also developing my skills in Linux, networking, and cybersecurity.
 
 [![GitHub](https://img.shields.io/badge/GitHub-said72006-181717?logo=github)](https://github.com/said72006)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Said%20Ahmed-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saidahmed-acybersecurityengineering/)
@@ -15,13 +15,14 @@ Building practical projects, strengthening my Linux and networking skills, and d
 
 ## 🚀 About Me
 
-I enjoy learning by building. My repositories combine university projects with hands-on practice in **networking, programming, Linux, and cybersecurity**.
+I enjoy learning by building. My repositories combine university projects with hands-on practice in **web development, networking, Linux, and cybersecurity**.
 
 My current focus is developing stronger practical skills in:
 
 - 🐧 Linux command line and system navigation
 - 🌐 Computer networking and network security
 - 🔐 Cybersecurity fundamentals and hands-on labs
+- 🌱 PHP and Laravel: Blade views, database migrations, and CRUD features
 - ☕ Java and Object-Oriented Programming
 - 🐍 Python networking and socket programming
 - 🧩 Troubleshooting and technical problem-solving
@@ -37,6 +38,8 @@ My current focus is developing stronger practical skills in:
 ![Python](https://img.shields.io/badge/Python-Networking-3776AB?logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?logo=github&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-Web-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-Web-FF2D20?logo=laravel&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-Web-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-Web-1572B6?logo=css3&logoColor=white)
 
@@ -99,6 +102,8 @@ OverTheWire Bandit
        ↓
 Cybersecurity & Hands-On Labs
 ```
+
+Alongside this networking and cybersecurity path, I’m practicing backend web development with PHP and Laravel.
 
 I prefer documenting practical work instead of only listing technologies. Each project is intended to show what I built, what I practiced, and what I learned.
 
